@@ -1,0 +1,92 @@
+C:/intelFPGA/17.1/SHA_256/median_3x3.v {1 {vlog -work work -stats=none {C:\intelFPGA\17.1\SHA_256\median_3x3.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module median_3x3_core
+
+Top level modules:
+	median_3x3_core
+
+} {} {}} C:/intelFPGA/17.1/SHA_256/tb_rgb_to_gray.v {1 {vlog -work work -stats=none {C:\intelFPGA\17.1\SHA_256\tb_rgb_to_gray.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module tb_rgb_to_gray
+
+Top level modules:
+	tb_rgb_to_gray
+
+} {} {}} {C:/intelFPGA/17.1/SHA_256/median_filter_top .v} {1 {vlog -work work -stats=none {C:\intelFPGA\17.1\SHA_256\median_filter_top .v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module median_filter_top
+
+Top level modules:
+	median_filter_top
+
+} {} {}} C:/intelFPGA/17.1/SHA_256/rgb_to_gray.v {1 {vlog -work work -stats=none {C:\intelFPGA\17.1\SHA_256\rgb_to_gray.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module rgb_to_gray
+
+Top level modules:
+	rgb_to_gray
+
+} {} {}} C:/intelFPGA/17.1/SHA_256/tb_median_3x3.v {1 {vlog -work work -stats=none {C:\intelFPGA\17.1\SHA_256\tb_median_3x3.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module tb_median_3x3
+
+Top level modules:
+	tb_median_3x3
+
+} {} {}} C:/intelFPGA/17.1/SHA_256/tb_median_filter.v {1 {vlog -work work -stats=none {C:\intelFPGA\17.1\SHA_256\tb_median_filter.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module tb_median_filter_style2
+
+Top level modules:
+	tb_median_filter_style2
+
+} {} {}} C:/intelFPGA/17.1/SHA_256/line_buffer.v {1 {vlog -work work -stats=none {C:\intelFPGA\17.1\SHA_256\line_buffer.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module line_buffer
+
+Top level modules:
+	line_buffer
+
+} {} {}} C:/intelFPGA/17.1/SHA_256/mssv.v {1 {vlog -work work -stats=none {C:\intelFPGA\17.1\SHA_256\mssv.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module mssv_23520470
+
+Top level modules:
+	mssv_23520470
+
+} {} {}} C:/intelFPGA/17.1/SHA_256/median_filter.v {1 {vlog -work work -stats=none {C:\intelFPGA\17.1\SHA_256\median_filter.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module median_filter
+
+Top level modules:
+	median_filter
+
+} {} {}} C:/intelFPGA/17.1/SHA_256/tb_mssv.v {1 {vlog -work work -stats=none {C:\intelFPGA\17.1\SHA_256\tb_mssv.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module tb_mssv_23520470
+
+Top level modules:
+	tb_mssv_23520470
+
+} {} {}} C:/intelFPGA/17.1/SHA_256/min2.v {1 {vlog -work work -stats=none {C:\intelFPGA\17.1\SHA_256\min2.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module min2
+
+Top level modules:
+	min2
+
+} {} {}} C:/intelFPGA/17.1/SHA_256/max2.v {1 {vlog -work work -stats=none {C:\intelFPGA\17.1\SHA_256\max2.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module max2
+
+Top level modules:
+	max2
+
+} {} {}} C:/intelFPGA/17.1/SHA_256/clamp3.v {1 {vlog -work work -stats=none {C:\intelFPGA\17.1\SHA_256\clamp3.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module clamp3
+
+Top level modules:
+	clamp3
+
+} {} {}}

@@ -1,0 +1,197 @@
+C:/intelFPGA/17.1/SHA_256/tb_sha256_constants.v {1 {vlog -work work -stats=none {C:\intelFPGA\17.1\SHA_256\tb_sha256_constants.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module tb_sha256_constants
+
+Top level modules:
+	tb_sha256_constants
+
+} {} {}} C:/intelFPGA/17.1/SHA_256/tb_initial_hash.v {1 {vlog -work work -stats=none {C:\intelFPGA\17.1\SHA_256\tb_initial_hash.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module tb_initial_hash
+
+Top level modules:
+	tb_initial_hash
+
+} {} {}} C:/intelFPGA/17.1/SHA_256/tb_TOP_SHA256_hieudt.v {1 {vlog -work work -stats=none {C:\intelFPGA\17.1\SHA_256\tb_TOP_SHA256_hieudt.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module tb_TOP_SHA256_HIEU
+
+Top level modules:
+	tb_TOP_SHA256_HIEU
+
+} {} {}} C:/intelFPGA/17.1/SHA_256/tb_sha256_function.v {1 {vlog -work work -stats=none {C:\intelFPGA\17.1\SHA_256\tb_sha256_function.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module tb_sha256_update
+
+Top level modules:
+	tb_sha256_update
+
+} {} {}} C:/intelFPGA/17.1/SHA_256/TOP_SHA256.v {1 {vlog -work work -stats=none {C:\intelFPGA\17.1\SHA_256\TOP_SHA256.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module TOP_SHA256
+
+Top level modules:
+	TOP_SHA256
+
+} {} {}} C:/intelFPGA/17.1/SHA_256/tb_intermediate_hash.v {1 {vlog -work work -stats=none {C:\intelFPGA\17.1\SHA_256\tb_intermediate_hash.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module tb_intermediate_hash
+
+Top level modules:
+	tb_intermediate_hash
+
+} {} {}} C:/intelFPGA/17.1/SHA_256/tb_preprocess.v {1 {vlog -work work -stats=none C:/intelFPGA/17.1/SHA_256/tb_preprocess.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module tb_preprocess
+
+Top level modules:
+	tb_preprocess
+
+} {} {}} C:/intelFPGA/17.1/SHA_256/tb_compression_function.v {1 {vlog -work work -stats=none {C:\intelFPGA\17.1\SHA_256\tb_compression_function.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module tb_compression_round
+
+Top level modules:
+	tb_compression_round
+
+} {} {}} C:/intelFPGA/17.1/SHA_256/parsing.v {1 {vlog -work work -stats=none {C:\intelFPGA\17.1\SHA_256\parsing.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module parsing
+
+Top level modules:
+	parsing
+
+} {} {}} C:/intelFPGA/17.1/SHA_256/tb_TOP_SHA256_RBB.v {1 {vlog -work work -stats=none {C:\intelFPGA\17.1\SHA_256\tb_TOP_SHA256_RBB.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module tb_TOP_SHA256_RedBlockBlue
+
+Top level modules:
+	tb_TOP_SHA256_RedBlockBlue
+
+} {} {}} C:/intelFPGA/17.1/SHA_256/final_hash.v {1 {vlog -work work -stats=none {C:\intelFPGA\17.1\SHA_256\final_hash.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module final_hash
+
+Top level modules:
+	final_hash
+
+} {} {}} C:/intelFPGA/17.1/SHA_256/tb_working_variables.v {1 {vlog -work work -stats=none {C:\intelFPGA\17.1\SHA_256\tb_working_variables.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module tb_working_variables
+
+Top level modules:
+	tb_working_variables
+
+} {} {}} C:/intelFPGA/17.1/SHA_256/sha256_function.v {1 {vlog -work work -stats=none {C:\intelFPGA\17.1\SHA_256\sha256_function.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module sha256_update
+
+Top level modules:
+	sha256_update
+
+} {} {}} C:/intelFPGA/17.1/SHA_256/intermediate_hash.v {1 {vlog -work work -stats=none {C:\intelFPGA\17.1\SHA_256\intermediate_hash.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module intermediate_hash
+
+Top level modules:
+	intermediate_hash
+
+} {} {}} C:/intelFPGA/17.1/SHA_256/tb_TOP_SHA256.v {1 {vlog -work work -stats=none {C:\intelFPGA\17.1\SHA_256\tb_TOP_SHA256.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module tb_TOP_SHA256
+
+Top level modules:
+	tb_TOP_SHA256
+
+} {} {}} C:/intelFPGA/17.1/SHA_256/tb_sha256_Dh_cntt.v {1 {vlog -work work -stats=none {C:\intelFPGA\17.1\SHA_256\tb_sha256_Dh_cntt.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module tb_TOP_SHA256_Dh_cntt
+
+Top level modules:
+	tb_TOP_SHA256_Dh_cntt
+
+} {} {}} C:/intelFPGA/17.1/SHA_256/working_variables.v {1 {vlog -work work -stats=none {C:\intelFPGA\17.1\SHA_256\working_variables.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module working_variables
+
+Top level modules:
+	working_variables
+
+} {} {}} C:/intelFPGA/17.1/SHA_256/message_schedule.v {1 {vlog -work work -stats=none {C:\intelFPGA\17.1\SHA_256\message_schedule.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module message_schedule
+
+Top level modules:
+	message_schedule
+
+} {} {}} C:/intelFPGA/17.1/SHA_256/tb_final_hash.v {1 {vlog -work work -stats=none {C:\intelFPGA\17.1\SHA_256\tb_final_hash.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module tb_final_hash
+
+Top level modules:
+	tb_final_hash
+
+} {} {}} C:/intelFPGA/17.1/SHA_256/tb_counter.v {1 {vlog -work work -stats=none {C:\intelFPGA\17.1\SHA_256\tb_counter.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module tb_counter
+
+Top level modules:
+	tb_counter
+
+} {} {}} C:/intelFPGA/17.1/SHA_256/initial_hash.v {1 {vlog -work work -stats=none {C:\intelFPGA\17.1\SHA_256\initial_hash.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module initial_hash
+
+Top level modules:
+	initial_hash
+
+} {} {}} C:/intelFPGA/17.1/SHA_256/sha256_constants.v {1 {vlog -work work -stats=none {C:\intelFPGA\17.1\SHA_256\sha256_constants.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module sha256_constants
+
+Top level modules:
+	sha256_constants
+
+} {} {}} C:/intelFPGA/17.1/SHA_256/tb_TOP_SHA256_DA1.v {1 {vlog -work work -stats=none {C:\intelFPGA\17.1\SHA_256\tb_TOP_SHA256_DA1.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module tb_TOP_SHA256_DA1
+
+Top level modules:
+	tb_TOP_SHA256_DA1
+
+} {} {}} C:/intelFPGA/17.1/SHA_256/tb_message_schedule.v {1 {vlog -work work -stats=none C:/intelFPGA/17.1/SHA_256/tb_message_schedule.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module tb_message_schedule
+
+Top level modules:
+	tb_message_schedule
+
+} {} {}} C:/intelFPGA/17.1/SHA_256/preprocess.v {1 {vlog -work work -stats=none {C:\intelFPGA\17.1\SHA_256\preprocess.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module preprocess
+
+Top level modules:
+	preprocess
+
+} {} {}} C:/intelFPGA/17.1/SHA_256/compression_function.v {1 {vlog -work work -stats=none {C:\intelFPGA\17.1\SHA_256\compression_function.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module compression_round
+
+Top level modules:
+	compression_round
+
+} {} {}} C:/intelFPGA/17.1/SHA_256/counter.v {1 {vlog -work work -stats=none {C:\intelFPGA\17.1\SHA_256\counter.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module counter
+
+Top level modules:
+	counter
+
+} {} {}} C:/intelFPGA/17.1/SHA_256/tb_parsing.v {1 {vlog -work work -stats=none {C:\intelFPGA\17.1\SHA_256\tb_parsing.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module tb_parsing
+
+Top level modules:
+	tb_parsing
+
+} {} {}}
